@@ -11,6 +11,7 @@ You can find all of our products on the homepage. Just click the product you wan
 For every product you buy on Verdoo, we'll plant trees that help offset your carbon footprint. So not only are you shopping sustainably, but you're also helping the planet!
 
 **Why Verdoo?**
+
 There are a lot of reasons to love Verdoo. Here are just a few:
 1. We make sustainable shopping easy.
 It takes less than 30 seconds to join Verdoo and start reducing your environmental impact. And there's no cost to join! The process is simple and easy to follow.
